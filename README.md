@@ -6,6 +6,23 @@ Timerithm is a lightweight Python utility for dates, times, durations, and calen
 
 You can write `hours(3)` instead of `timedelta(hours=3)`, move a date forward by a calendar month, and inspect the result without repeating `datetime.timedelta(...)` boilerplate. The calendar remains complicated; your code can at least be polite about it.
 
+> [!IMPORTANT]
+> **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
+>
+> ```bash
+> pip install yapping-timerithm
+> ```
+>
+> Then import it in Python using the module name, minus the `yapping-` prefix:
+>
+> ```python
+> import timerithm
+> ```
+>
+> Remember: `yapping-timerithm` is the package name; `timerithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+>
+> Happy hacking! And remember, time is an illusion. Build times are not.
+
 [What it does](#what-it-does) · [Get started](#get-started) · [A quick example](#a-quick-example) · [How it fits together](#how-it-fits-together) · [Reference](#reference) · [Examples](#examples) · [Good to know](#good-to-know) · [Design notes](#design-notes) · [License](#license)
 
 ## What it does
