@@ -10,16 +10,16 @@ You can write `hours(3)` instead of `timedelta(hours=3)`, move a date forward by
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
 > ```bash
-> pip install yapping-timerithm
+> pip install wowland-timerithm
 > ```
 >
-> Then import it in Python using the module name, minus the `yapping-` prefix:
+> Then import it in Python using the module name, minus the `wowland-` prefix:
 >
 > ```python
 > import timerithm
 > ```
 >
-> Remember: `yapping-timerithm` is the package name; `timerithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+> Remember: `wowland-timerithm` is the package name; `timerithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
 >
 > Happy hacking! And remember, time is an illusion. Build times are not.
 
